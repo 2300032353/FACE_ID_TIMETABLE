@@ -1,0 +1,18 @@
+{
+    "Student A": {
+        "Monday": [
+            {"time": "09:00-10:00", "subject": "Mathematics", "room": "101"},
+            {"time": "10:00-11:00", "subject": "Physics", "room": "Lab 1"},
+            {"time": "11:00-12:00", "subject": "Chemistry", "room": "Lab 2"}
+        ],
+        "Tuesday": [
+            {"time": "09:00-10:00", "subject": "English", "room": "203"},
+            {"time": "10:00-11:00", "subject": "History", "room": "204"}
+        ],
+        "Wednesday": [],
+        "Thursday": [],
+        "Friday": [],
+        "Saturday": [],
+        "Sunday": []
+    }
+}
