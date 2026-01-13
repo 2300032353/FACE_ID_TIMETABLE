@@ -1,17 +1,260 @@
 {
     "Student A": {
         "Monday": [
-            {"time": "09:00-10:00", "subject": "Mathematics", "room": "101"},
-            {"time": "10:00-11:00", "subject": "Physics", "room": "Lab 1"},
-            {"time": "11:00-12:00", "subject": "Chemistry", "room": "Lab 2"}
+            {
+                "time": "09:00-10:00",
+                "subject": "Mathematics",
+                "room": "101"
+            },
+            {
+                "time": "10:00-11:00",
+                "subject": "Physics",
+                "room": "Lab 1"
+            },
+            {
+                "time": "11:00-12:00",
+                "subject": "Chemistry",
+                "room": "Lab 2"
+            }
         ],
         "Tuesday": [
-            {"time": "09:00-10:00", "subject": "English", "room": "203"},
-            {"time": "10:00-11:00", "subject": "History", "room": "204"}
+            {
+                "time": "09:00-10:00",
+                "subject": "English",
+                "room": "203"
+            },
+            {
+                "time": "10:00-11:00",
+                "subject": "History",
+                "room": "204"
+            }
         ],
         "Wednesday": [],
         "Thursday": [],
         "Friday": [],
+        "Saturday": [],
+        "Sunday": []
+    },
+    "lohitha": {
+        "Monday": [
+            {
+                "time": "09:00 - 10:00",
+                "subject": "Biology",
+                "room": "Lab B"
+            },
+            {
+                "time": "11:00 - 12:00",
+                "subject": "Physics",
+                "room": "Room 102"
+            },
+            {
+                "time": "13:00 - 14:00",
+                "subject": "Chemistry",
+                "room": "Room 102"
+            },
+            {
+                "time": "14:00 - 15:00",
+                "subject": "History",
+                "room": "Lab B"
+            }
+        ],
+        "Tuesday": [
+            {
+                "time": "09:00 - 10:00",
+                "subject": "Computer Science",
+                "room": "Lab B"
+            },
+            {
+                "time": "10:00 - 11:00",
+                "subject": "History",
+                "room": "Lab B"
+            },
+            {
+                "time": "14:00 - 15:00",
+                "subject": "Computer Science",
+                "room": "Room 101"
+            }
+        ],
+        "Wednesday": [
+            {
+                "time": "10:00 - 11:00",
+                "subject": "Physics",
+                "room": "Auditorium"
+            },
+            {
+                "time": "11:00 - 12:00",
+                "subject": "Physics",
+                "room": "Lab B"
+            },
+            {
+                "time": "13:00 - 14:00",
+                "subject": "Chemistry",
+                "room": "Auditorium"
+            },
+            {
+                "time": "14:00 - 15:00",
+                "subject": "Chemistry",
+                "room": "Auditorium"
+            }
+        ],
+        "Thursday": [
+            {
+                "time": "09:00 - 10:00",
+                "subject": "Computer Science",
+                "room": "Room 102"
+            },
+            {
+                "time": "10:00 - 11:00",
+                "subject": "Physics",
+                "room": "Lab A"
+            },
+            {
+                "time": "11:00 - 12:00",
+                "subject": "Physics",
+                "room": "Room 102"
+            },
+            {
+                "time": "13:00 - 14:00",
+                "subject": "History",
+                "room": "Room 102"
+            },
+            {
+                "time": "14:00 - 15:00",
+                "subject": "English",
+                "room": "Auditorium"
+            }
+        ],
+        "Friday": [
+            {
+                "time": "09:00 - 10:00",
+                "subject": "History",
+                "room": "Auditorium"
+            },
+            {
+                "time": "10:00 - 11:00",
+                "subject": "Biology",
+                "room": "Lab A"
+            },
+            {
+                "time": "11:00 - 12:00",
+                "subject": "Biology",
+                "room": "Auditorium"
+            },
+            {
+                "time": "13:00 - 14:00",
+                "subject": "Chemistry",
+                "room": "Room 101"
+            },
+            {
+                "time": "14:00 - 15:00",
+                "subject": "Physics",
+                "room": "Lab A"
+            }
+        ],
+        "Saturday": [],
+        "Sunday": []
+    },
+    "veda": {
+        "Monday": [
+            {
+                "time": "09:00 - 10:00",
+                "subject": "Mathematics",
+                "room": "Room 101"
+            },
+            {
+                "time": "11:00 - 12:00",
+                "subject": "English",
+                "room": "Room 102"
+            },
+            {
+                "time": "13:00 - 14:00",
+                "subject": "English",
+                "room": "Room 101"
+            },
+            {
+                "time": "14:00 - 15:00",
+                "subject": "Chemistry",
+                "room": "Lab A"
+            }
+        ],
+        "Tuesday": [
+            {
+                "time": "09:00 - 10:00",
+                "subject": "Biology",
+                "room": "Room 102"
+            },
+            {
+                "time": "13:00 - 14:00",
+                "subject": "Mathematics",
+                "room": "Room 101"
+            },
+            {
+                "time": "14:00 - 15:00",
+                "subject": "Physics",
+                "room": "Lab A"
+            }
+        ],
+        "Wednesday": [
+            {
+                "time": "09:00 - 10:00",
+                "subject": "Physics",
+                "room": "Lab A"
+            },
+            {
+                "time": "13:00 - 14:00",
+                "subject": "History",
+                "room": "Auditorium"
+            },
+            {
+                "time": "14:00 - 15:00",
+                "subject": "Chemistry",
+                "room": "Room 101"
+            }
+        ],
+        "Thursday": [
+            {
+                "time": "09:00 - 10:00",
+                "subject": "Mathematics",
+                "room": "Lab A"
+            },
+            {
+                "time": "10:00 - 11:00",
+                "subject": "Computer Science",
+                "room": "Auditorium"
+            },
+            {
+                "time": "11:00 - 12:00",
+                "subject": "Computer Science",
+                "room": "Lab A"
+            },
+            {
+                "time": "13:00 - 14:00",
+                "subject": "Computer Science",
+                "room": "Room 102"
+            },
+            {
+                "time": "14:00 - 15:00",
+                "subject": "Physics",
+                "room": "Room 102"
+            }
+        ],
+        "Friday": [
+            {
+                "time": "10:00 - 11:00",
+                "subject": "History",
+                "room": "Room 102"
+            },
+            {
+                "time": "11:00 - 12:00",
+                "subject": "English",
+                "room": "Auditorium"
+            },
+            {
+                "time": "13:00 - 14:00",
+                "subject": "Mathematics",
+                "room": "Room 101"
+            }
+        ],
         "Saturday": [],
         "Sunday": []
     }

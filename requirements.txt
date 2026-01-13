@@ -1,4 +1,4 @@
-opencv-python
-face-recognition
+opencv-contrib-python
 numpy
 Pillow
+
